@@ -4,7 +4,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="preload" href="/assets/fonts/montserrat-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="icon" href="/favicon.ico" sizes="32x32">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -81,6 +81,13 @@
   <!-- ===== END SCHEMA.ORG ===== -->
 
   <style>
+    /* Montserrat, self-hosted (SIL OFL, assets/fonts/OFL_LICENSE.txt), 2026-12-14 */
+    @font-face{font-family:"Montserrat";font-style:normal;font-weight:300;font-display:swap;src:url(/assets/fonts/montserrat-latin-300-normal.woff2) format("woff2")}
+    @font-face{font-family:"Montserrat";font-style:normal;font-weight:400;font-display:swap;src:url(/assets/fonts/montserrat-latin-400-normal.woff2) format("woff2")}
+    @font-face{font-family:"Montserrat";font-style:normal;font-weight:500;font-display:swap;src:url(/assets/fonts/montserrat-latin-500-normal.woff2) format("woff2")}
+    @font-face{font-family:"Montserrat";font-style:normal;font-weight:600;font-display:swap;src:url(/assets/fonts/montserrat-latin-600-normal.woff2) format("woff2")}
+    @font-face{font-family:"Montserrat";font-style:normal;font-weight:700;font-display:swap;src:url(/assets/fonts/montserrat-latin-700-normal.woff2) format("woff2")}
+    
     /* ===== RESET & BASE ===== */
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
     :root {
@@ -1808,7 +1815,7 @@
           <div class="highlight-icon">&#127891;</div>
           <div class="highlight-text">
             <strong>Education & Credentials</strong>
-            B.S. Information Technology, Purdue Global, Summa Cum Laude, Dec 2025. TS/SCI eligible (adjudicated, current). Security+ renewal in progress &#8594; CISM (Q1 2027) &#8594; CISSP (Q3 2027).
+            B.S. Information Technology, Purdue Global, Summa Cum Laude, Dec 2025. TS/SCI eligible (adjudicated, current). Security+ renewal in progress &#8594; CISM (Q4 2027) &#8594; PMP (2028) &#8594; CISSP (2029).
           </div>
         </div>
         <div class="highlight-item">
@@ -2036,7 +2043,21 @@
               </span>
               <div class="cert-progress-bar"><div class="cert-progress-fill" id="cert-cism"></div></div>
             </td>
-            <td class="target-date">Target: Q1 2027</td>
+            <td class="target-date">Target: Q4 2027</td>
+          </tr>
+          <tr>
+            <td>
+              <div class="cert-name">PMP</div>
+              <div class="cert-issuer">Project Management Professional</div>
+            </td>
+            <td>PMI</td>
+            <td>
+              <span class="status-pill status-planned">
+                <span class="status-dot"></span>
+                Planned
+              </span>
+            </td>
+            <td class="target-date">Target: 2028</td>
           </tr>
           <tr>
             <td>
@@ -2050,7 +2071,7 @@
                 Planned
               </span>
             </td>
-            <td class="target-date">Target: Q3 2027</td>
+            <td class="target-date">Target: 2029</td>
           </tr>
           <tr>
             <td>
@@ -2101,11 +2122,9 @@
     <div class="nec-note fade-in">
       <strong>How this sequence is ordered</strong>
       <div style="margin-top:8px;line-height:1.6;">
-        Security+ first, then CISM, then CISSP, all targeted to complete before separation in February 2028.
-        CISM and CISSP overlap heavily in study material, so they are sequenced back to back rather than spread out.
+        Security+ renewal first, then CISM (target Q4 2027), PMP (planned 2028) and CISSP (planned 2029).
         Under DoD Manual 8140.03, which superseded the 8570 information assurance baseline, CISM and CISSP each
-        satisfy the qualification that Security+ covers, so the ladder is deliberately short.
-        PMP is not on this ladder. It is a post-retirement item I will pursue only if a specific role calls for it.
+        satisfy the qualification that Security+ covers.
       </div>
     </div>
 
@@ -2617,9 +2636,8 @@
   // SITE CONFIG, The ONLY block you need to edit for routine updates.
   // ================================================================
   const SITE_CONFIG = {
-    lastUpdated:     'September 2026',          // Footer date, update on every push
+    lastUpdated:     'December 2026',          // Footer date, update on every push
     email:           'travis@buteranet.com',    // Contact email shown on site
-    analyticsToken:  'YOUR_CF_ANALYTICS_TOKEN', // TODO: Replace after Cloudflare Web Analytics setup
     // Cert progress percentages (0&ndash;100). Only "In Progress" certs need a value.
     certSecplus:  75,   // CompTIA Security+ retake         (0&ndash;100)
     certCism:     35,   // CISM                            (0&ndash;100)
