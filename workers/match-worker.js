@@ -26,7 +26,7 @@ Responsible for cybersecurity posture across seven operational fast-attack subma
 
 **Service:** U.S. Navy Senior Chief Petty Officer (E-8) | 18+ years DoD enterprise IT & cybersecurity leadership
 
-**Clearance:** Active Top Secret / SCI Eligible (TS/SCI)
+**Clearance:** TS/SCI eligible (adjudicated, current)
 
 **Education:** B.S. Information Technology, Purdue Global, Summa Cum Laude, December 2025
 
@@ -51,13 +51,12 @@ Responsible for cybersecurity posture across seven operational fast-attack subma
 - Mentored and trained junior ISSM-track personnel
 
 **Certifications (in progress, targeted completion before retirement):**
-- CompTIA Security+ (75% complete)
-- CISM, Certified Information Security Manager (35% complete)
-- PMP, Project Management Professional (pursuing)
-- CISSP (pursuing, after CISM)
+- CompTIA Security+ (renewal in progress)
+- CISM, Certified Information Security Manager (in progress, target Q1 2027)
+- CISSP (planned, target Q3 2027, after CISM)
 
 **Target Roles Post-Retirement:**
-ISSM, ISSO, Cybersecurity Manager, IT Program Manager, Director of IT/Cyber, cleared defense contractor roles (Leidos, SAIC, Booz Allen, GDIT, Peraton, Raytheon, Northrop Grumman, etc.), Federal civilian (GS-13/14/15, DoD/IC), Senior Cybersecurity Analyst
+ISSM, ISSO, Cybersecurity Manager, IT Program Manager, Director of IT/Cyber, cleared defense contractor roles (Leidos, SAIC, Booz Allen, GDIT, Peraton, Raytheon, Northrop Grumman, etc.), Federal civilian (GS-13/14, DoD/IC), Senior Cybersecurity Analyst
 
 ## Your Task
 
