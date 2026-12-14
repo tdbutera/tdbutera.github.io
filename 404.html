@@ -23,12 +23,12 @@
       align-items: center; justify-content: center; padding: 40px 24px;
     }
     .code {
-      font-size: 6rem; font-weight: 900; color: var(--navy-mid);
+      font-size: 6rem; font-weight: 900; color: var(--gold);
       line-height: 1; margin-bottom: 8px; letter-spacing: -4px;
     }
     .label {
       font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.12em;
-      font-weight: 700; color: var(--gold); margin-bottom: 24px;
+      font-weight: 700; color: var(--gold-light); margin-bottom: 24px;
     }
     h1 { font-size: 1.5rem; font-weight: 700; color: var(--white); margin-bottom: 12px; }
     p { color: var(--text-muted); font-size: 0.95rem; line-height: 1.6; margin-bottom: 36px; max-width: 420px; text-align: center; }
@@ -42,14 +42,22 @@
     }
     .btn-primary:hover { background: var(--gold-light); }
     .btn-outline {
-      border: 1px solid var(--border); color: var(--gold);
+      border: 1px solid var(--border); color: var(--gold-light);
     }
-    .btn-outline:hover { border-color: var(--gold); background: rgba(174,129,64,0.08); }
+    .btn-outline:hover { border-color: var(--gold-light); background: rgba(174,129,64,0.08); }
+    /* 2026-12-14 refinement: skip link, in-text link underline, target size */
+    .skip-link{position:absolute;left:-9999px;top:0;z-index:2000;background:#001B31;color:#fff;padding:12px 18px;font-weight:600;text-decoration:none}
+    .skip-link:focus{left:0}
+    main p a:not([class]), main li a:not([class]), .resume-note a, .author-bio a, footer a:not([class]){text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.18em}
+    .blog-read-more{min-height:28px;padding:4px 0}
+    .biz-link{min-height:24px}
   </style>
 </head>
 <body>
+<a class="skip-link" href="#main">Skip to content</a>
+  <main id="main">
   <img src="/assets/brand/bns-mark-reversed.svg" alt="BNS" width="108" height="30" style="height:30px;width:auto;margin:0 auto 22px;display:block">
-  <div class="code">404</div>
+<div class="code" aria-hidden="true">404</div>
   <div class="label">&#9679; Page Not Found</div>
   <h1>That page does not exist.</h1>
   <p>You may have followed an outdated link. Everything on buteranet.com is still here, just one click below.</p>
@@ -58,5 +66,7 @@
     <a href="/#blog" class="btn-outline">Read the Blog</a>
     <a href="/#contact" class="btn-outline">Get In Touch</a>
   </div>
+</main>
+
 </body>
 </html>

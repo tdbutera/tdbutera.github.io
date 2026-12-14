@@ -12,12 +12,12 @@
   <meta name="description" content="An access point at a client site was offline for eleven days. The hardware was fine. What failed was a missing line of paperwork. Four field rules came from it.">
 
   <meta property="og:type"        content="article" />
-  <meta property="og:url"         content="https://buteranet.com/ap-dead-11-days.html" />
+  <meta property="og:url"         content="https://buteranet.com/ap-dead-11-days" />
   <meta property="og:title"       content="The Access Point That Was Dead for 11 Days (Nothing Was Broken)" />
   <meta property="og:description" content="The hardware was fine. The cable was fine. What failed was the paper trail. Documentation is a network component." />
   <meta property="og:image"       content="https://buteranet.com/og-preview.png" />
   <meta name="twitter:card"       content="summary_large_image" />
-  <link rel="canonical"           href="https://buteranet.com/ap-dead-11-days.html" />
+  <link rel="canonical"           href="https://buteranet.com/ap-dead-11-days" />
   <meta name="author"             content="Travis D. Butera" />
 
   <script type="application/ld+json">
@@ -38,8 +38,8 @@
     },
     "datePublished": "2026-08-09",
     "dateModified": "2026-08-09",
-    "url": "https://buteranet.com/ap-dead-11-days.html",
-    "mainEntityOfPage": "https://buteranet.com/ap-dead-11-days.html",
+    "url": "https://buteranet.com/ap-dead-11-days",
+    "mainEntityOfPage": "https://buteranet.com/ap-dead-11-days",
     "keywords": ["network documentation", "managed IT Hawaii", "network troubleshooting", "access point offline", "small business IT", "MSP field notes", "IT documentation discipline"]
   }
   </script>
@@ -69,7 +69,7 @@
       color: var(--text-body);
       line-height: 1.75;
     }
-    a { color: var(--gold); text-decoration: none; transition: color var(--transition); }
+    a { color: var(--gold-light); text-decoration: none; transition: color var(--transition); }
     a:hover { color: var(--gold-light); }
 
     .site-header {
@@ -81,12 +81,12 @@
       align-items: center;
     }
     .site-header .logo { font-weight: 700; color: var(--white); font-size: 1.1rem; }
-    .site-header .logo span { color: var(--gold); }
+    .site-header .logo span { color: var(--gold-light); }
     .site-header .logo { display: inline-flex; align-items: center; gap: 12px; text-decoration: none; }
     .nav-mark { height: 22px; width: auto; display: block; }
     footer .foot-mark { height: 18px; width: auto; display: inline-block; vertical-align: middle; margin-right: 10px; }
     .site-header nav a { color: var(--text-muted); font-size: 0.9rem; margin-left: 24px; }
-    .site-header nav a:hover { color: var(--gold); }
+    .site-header nav a:hover { color: var(--gold-light); }
 
     .article-hero {
       background: linear-gradient(135deg, var(--navy-dark) 0%, var(--navy-mid) 100%);
@@ -99,7 +99,7 @@
       text-transform: uppercase;
       letter-spacing: 0.12em;
       font-weight: 700;
-      color: var(--gold);
+      color: var(--gold-light);
       margin-bottom: 16px;
     }
     .article-title {
@@ -140,7 +140,7 @@
     .article-container h3 {
       font-size: 1.05rem;
       font-weight: 700;
-      color: var(--gold);
+      color: var(--gold-light);
       margin: 2em 0 0.6em;
     }
     .article-container strong { color: var(--white); }
@@ -168,7 +168,7 @@
     }
     .level-table th {
       background: var(--navy-light);
-      color: var(--gold);
+      color: var(--gold-light);
       font-weight: 700;
       text-align: left;
       padding: 10px 14px;
@@ -198,7 +198,7 @@
       text-transform: uppercase;
       letter-spacing: 0.08em;
       font-weight: 700;
-      color: var(--gold);
+      color: var(--gold-light);
       margin-bottom: 12px;
     }
     .checklist-card ul {
@@ -218,7 +218,7 @@
       content: "\2713";
       position: absolute;
       left: 0;
-      color: var(--gold);
+      color: var(--gold-light);
       font-weight: 700;
       font-size: 0.8rem;
       top: 7px;
@@ -249,7 +249,7 @@
       padding: 16px 18px;
       transition: border-color var(--transition);
     }
-    .related-card:hover { border-color: var(--gold); }
+    .related-card:hover { border-color: var(--gold-light); }
     .related-card-title {
       font-size: 0.88rem;
       font-weight: 600;
@@ -257,7 +257,7 @@
       line-height: 1.4;
       margin-bottom: 6px;
     }
-    .related-card-link { font-size: 0.78rem; color: var(--gold); font-weight: 600; }
+    .related-card-link { font-size: 0.78rem; color: var(--gold-light); font-weight: 600; }
 
     .author-box {
       border-top: 1px solid var(--border);
@@ -278,7 +278,7 @@
       justify-content: center;
       flex-shrink: 0;
       font-size: 1.3rem;
-      color: var(--gold);
+      color: var(--gold-light);
       font-weight: 800;
     }
     .author-name { font-weight: 700; color: var(--white); font-size: 0.95rem; margin-bottom: 4px; }
@@ -291,9 +291,16 @@
       font-size: 0.8rem;
       color: var(--text-muted);
     }
+    /* 2026-12-14 refinement: skip link, in-text link underline, target size */
+    .skip-link{position:absolute;left:-9999px;top:0;z-index:2000;background:#001B31;color:#fff;padding:12px 18px;font-weight:600;text-decoration:none}
+    .skip-link:focus{left:0}
+    main p a:not([class]), main li a:not([class]), .resume-note a, .author-bio a, footer a:not([class]){text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.18em}
+    .blog-read-more{min-height:28px;padding:4px 0}
+    .biz-link{min-height:24px}
   </style>
 </head>
 <body>
+<a class="skip-link" href="#main">Skip to content</a>
 
 <header class="site-header">
   <a class="logo" href="/" aria-label="Travis D. Butera, home"><img class="nav-mark" src="/assets/brand/bns-mark-reversed.svg" alt="BNS" width="79" height="22"><b class="nav-name">Travis D. <span>Butera</span></b></a>
@@ -304,6 +311,7 @@
   </nav>
 </header>
 
+<main id="main">
 <div class="article-hero">
   <div class="article-category">Field Notes &middot; Managed IT</div>
   <h1 class="article-title">The Access Point That Was Dead for 11 Days (Nothing Was Broken)</h1>
@@ -405,13 +413,15 @@
     <div>
       <div class="author-name">Travis D. Butera</div>
       <div class="author-bio">
-        U.S. Navy Senior Chief &amp; ISSM with 18+ years executing DoD cybersecurity, RMF/ATO lifecycles, and enterprise IT programs across seven operational submarines. NEC 741A (ISSM), NEC 742A (NSVT). Active TS/SCI. Available February 2028.<br><br>
+        U.S. Navy Senior Chief &amp; ISSM with 18+ years executing DoD cybersecurity, RMF/ATO lifecycles, and enterprise IT programs across seven operational submarines. NEC 741A (ISSM), NEC 742A (NSVT). TS/SCI eligible. Available February 2028.<br><br>
         <a href="mailto:travis@buteranet.com">travis@buteranet.com</a> &nbsp;&middot;&nbsp; <a href="/">buteranet.com</a>
       </div>
     </div>
   </div>
 
 </article>
+
+</main>
 
 <footer><img class="foot-mark" src="/assets/brand/bns-mark-reversed.svg" alt="BNS" width="65" height="18">&copy; Travis D. Butera &nbsp;&middot;&nbsp; <a href="/">buteranet.com</a></footer>
 

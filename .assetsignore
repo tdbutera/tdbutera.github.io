@@ -34,3 +34,6 @@ package-lock.json
 _ReviewForDelete
 _ReviewForDelete/**
 *.bak
+
+# Private LinkedIn coaching notes: kept in the repo, never published (2026-12-14)
+butera_linkedin_guide.pdf

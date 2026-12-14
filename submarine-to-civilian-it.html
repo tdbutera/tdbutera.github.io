@@ -11,11 +11,11 @@
   <title>Submarine Networks to Civilian IT | Travis D. Butera</title>
   <meta name="description" content="Eighteen years running mission-critical networks on submarines taught me what no certification covers. What transfers to civilian IT and what needs translation.">
   <meta property="og:type"        content="article" />
-  <meta property="og:url"         content="https://buteranet.com/submarine-to-civilian-it.html" />
+  <meta property="og:url"         content="https://buteranet.com/submarine-to-civilian-it" />
   <meta property="og:title"       content="From Submarine Networks to Civilian IT: What Actually Transfers" />
   <meta property="og:description" content="18+ years running mission-critical networks on submarines taught me things no certification covers. Here is what I expect will transfer, and what will require translation." />
   <meta property="og:image"       content="https://buteranet.com/og-preview.png" />
-  <link rel="canonical" href="https://buteranet.com/submarine-to-civilian-it.html" />
+  <link rel="canonical" href="https://buteranet.com/submarine-to-civilian-it" />
     <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -34,8 +34,8 @@
     },
     "datePublished": "2026-04-01",
     "dateModified": "2026-04-01",
-    "url": "https://buteranet.com/submarine-to-civilian-it.html",
-    "mainEntityOfPage": "https://buteranet.com/submarine-to-civilian-it.html"
+    "url": "https://buteranet.com/submarine-to-civilian-it",
+    "mainEntityOfPage": "https://buteranet.com/submarine-to-civilian-it"
   }
   </script>
   <style>
@@ -63,7 +63,7 @@
       color: var(--text-body);
       line-height: 1.75;
     }
-    a { color: var(--gold); text-decoration: none; transition: color var(--transition); }
+    a { color: var(--gold-light); text-decoration: none; transition: color var(--transition); }
     a:hover { color: var(--gold-light); }
 
     /* &#9472;&#9472; Header &#9472;&#9472; */
@@ -76,12 +76,12 @@
       align-items: center;
     }
     .site-header .logo { font-weight: 700; color: var(--white); font-size: 1.1rem; }
-    .site-header .logo span { color: var(--gold); }
+    .site-header .logo span { color: var(--gold-light); }
     .site-header .logo { display: inline-flex; align-items: center; gap: 12px; text-decoration: none; }
     .nav-mark { height: 22px; width: auto; display: block; }
     footer .foot-mark { height: 18px; width: auto; display: inline-block; vertical-align: middle; margin-right: 10px; }
     .site-header nav a { color: var(--text-muted); font-size: 0.9rem; margin-left: 24px; }
-    .site-header nav a:hover { color: var(--gold); }
+    .site-header nav a:hover { color: var(--gold-light); }
 
     /* &#9472;&#9472; Hero banner &#9472;&#9472; */
     .article-hero {
@@ -93,7 +93,7 @@
     .article-hero .category {
       display: inline-block;
       background: rgba(174,129,64,0.15);
-      color: var(--gold);
+      color: var(--gold-light);
       border: 1px solid var(--border);
       border-radius: 4px;
       font-size: 0.75rem;
@@ -142,7 +142,7 @@
     }
     .article-wrap h3 {
       font-size: 1.1rem;
-      color: var(--gold);
+      color: var(--gold-light);
       margin: 32px 0 10px;
     }
     .article-wrap p { margin-bottom: 20px; }
@@ -204,7 +204,7 @@
       background: var(--navy-light);
       border: 2px solid var(--gold);
       display: flex; align-items: center; justify-content: center;
-      font-weight: 700; color: var(--gold); font-size: 1.1rem;
+      font-weight: 700; color: var(--gold-light); font-size: 1.1rem;
       flex-shrink: 0;
     }
     .author-name { font-weight: 700; color: var(--white); margin-bottom: 4px; }
@@ -219,7 +219,7 @@
       font-size: 0.9rem;
       margin-bottom: 40px;
     }
-    .back-link:hover { color: var(--gold); }
+    .back-link:hover { color: var(--gold-light); }
 
     footer {
       text-align: center;
@@ -228,6 +228,12 @@
       color: var(--text-muted);
       font-size: 0.85rem;
     }
+    /* 2026-12-14 refinement: skip link, in-text link underline, target size */
+    .skip-link{position:absolute;left:-9999px;top:0;z-index:2000;background:#001B31;color:#fff;padding:12px 18px;font-weight:600;text-decoration:none}
+    .skip-link:focus{left:0}
+    main p a:not([class]), main li a:not([class]), .resume-note a, .author-bio a, footer a:not([class]){text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.18em}
+    .blog-read-more{min-height:28px;padding:4px 0}
+    .biz-link{min-height:24px}
   </style>
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="From Submarine Networks to Civilian IT: What Actually Transfers" />
@@ -235,6 +241,7 @@
   <meta name="twitter:image" content="https://buteranet.com/og-preview.png" />
 </head>
 <body>
+<a class="skip-link" href="#main">Skip to content</a>
 
   <header class="site-header">
     <a class="logo" href="/" aria-label="Travis D. Butera, home"><img class="nav-mark" src="/assets/brand/bns-mark-reversed.svg" alt="BNS" width="79" height="22"><b class="nav-name">Travis D. <span>Butera</span></b></a>
@@ -245,7 +252,8 @@
     </nav>
   </header>
 
-  <div class="article-hero">
+  <main id="main">
+<div class="article-hero">
     <div class="category">Career Transition</div>
     <h1>From Submarine Networks to Civilian IT: What Actually Transfers</h1>
     <p class="subtitle">18+ years running mission-critical networks underwater taught me things no certification covers. Here is my honest account of what I expect to cross over, and what will require translation.</p>
@@ -398,15 +406,15 @@
     <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;">
       <a href="/rmf-in-practice.html" style="background:var(--navy-mid);border:1px solid var(--border);border-radius:8px;padding:16px 18px;text-decoration:none;display:block;transition:border-color 0.25s ease;" onmouseover="this.style.borderColor='var(--gold)'" onmouseout="this.style.borderColor='rgba(174,129,64,0.25)'">
         <div style="font-size:0.88rem;font-weight:600;color:#fff;line-height:1.4;margin-bottom:6px;">RMF in Practice: What the Checklist Does Not Tell You</div>
-        <span style="font-size:0.78rem;color:var(--gold);font-weight:600;">Read &rarr;</span>
+        <span style="font-size:0.78rem;color:var(--gold-light);font-weight:600;">Read &rarr;</span>
       </a>
       <a href="/dod-cyber-inspections.html" style="background:var(--navy-mid);border:1px solid var(--border);border-radius:8px;padding:16px 18px;text-decoration:none;display:block;transition:border-color 0.25s ease;" onmouseover="this.style.borderColor='var(--gold)'" onmouseout="this.style.borderColor='rgba(174,129,64,0.25)'">
         <div style="font-size:0.88rem;font-weight:600;color:#fff;line-height:1.4;margin-bottom:6px;">Why Most DoD Cyber Inspections Fail Before They Start</div>
-        <span style="font-size:0.78rem;color:var(--gold);font-weight:600;">Read &rarr;</span>
+        <span style="font-size:0.78rem;color:var(--gold-light);font-weight:600;">Read &rarr;</span>
       </a>
       <a href="/issm-test-building-system-i-audit.html" style="background:var(--navy-mid);border:1px solid var(--border);border-radius:8px;padding:16px 18px;text-decoration:none;display:block;transition:border-color 0.25s ease;" onmouseover="this.style.borderColor='var(--gold)'" onmouseout="this.style.borderColor='rgba(174,129,64,0.25)'">
         <div style="font-size:0.88rem;font-weight:600;color:#fff;line-height:1.4;margin-bottom:6px;">The ISSM Test: Building a System I Would Have to Audit</div>
-        <span style="font-size:0.78rem;color:var(--gold);font-weight:600;">Read &rarr;</span>
+        <span style="font-size:0.78rem;color:var(--gold-light);font-weight:600;">Read &rarr;</span>
       </a>
     </div>
   </div>
@@ -416,7 +424,7 @@
       <div>
         <div class="author-name">Travis D. Butera</div>
         <div class="author-bio">
-          U.S. Navy Senior Chief &amp; ISSM with 18+ years executing Department of Defense (DoD) cybersecurity, RMF/Authority to Operate (ATO) lifecycles, and enterprise IT operations. TS/SCI cleared. Available February 2028.
+          U.S. Navy Senior Chief &amp; ISSM with 18+ years executing Department of Defense (DoD) cybersecurity, RMF/Authority to Operate (ATO) lifecycles, and enterprise IT operations. TS/SCI eligible. Available February 2028.
           <br/>
           <a href="mailto:travis@buteranet.com">travis@buteranet.com</a> &nbsp;&middot;&nbsp; <a href="/">buteranet.com</a>
         </div>
@@ -425,7 +433,9 @@
 
   </article>
 
-  <footer>
+  </main>
+
+<footer>
     &copy; Travis D. Butera &nbsp;&middot;&nbsp; <a href="/">buteranet.com</a>
   </footer>
 
