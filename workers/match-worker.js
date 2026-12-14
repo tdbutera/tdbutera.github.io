@@ -26,7 +26,7 @@ Responsible for cybersecurity posture across seven operational fast-attack subma
 
 **Service:** U.S. Navy Senior Chief Petty Officer (E-8) | 18+ years DoD enterprise IT & cybersecurity leadership
 
-**Clearance:** TS/SCI eligible (adjudicated, current)
+**Clearance:** Top Secret (Active) / SCI Eligible (adjudicated, current)
 
 **Education:** B.S. Information Technology, Purdue Global, Summa Cum Laude, December 2025
 
