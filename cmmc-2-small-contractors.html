@@ -17,7 +17,7 @@
   <meta property="og:description" content="Most small defense contractors are preparing for CMMC 2.0 the wrong way. Here is what Level 2 actually requires and what your first 90 days should look like." />
   <meta property="og:image"       content="https://buteranet.com/og-preview.png" />
   <meta name="twitter:card"       content="summary_large_image" />
-  <link rel="canonical"           href="https://buteranet.com/cmmc-2-small-contractors" />
+  <link rel="canonical"           href="https://net.buteranet.com/field-notes/cmmc-2-small-contractors/" />
   <meta name="author"             content="Travis D. Butera" />
 
   <script type="application/ld+json">
@@ -37,9 +37,9 @@
       "url": "https://buteranet.com"
     },
     "datePublished": "2026-05-24",
-    "dateModified": "2026-05-24",
+    "dateModified": "2026-12-31",
     "url": "https://buteranet.com/cmmc-2-small-contractors",
-    "mainEntityOfPage": "https://buteranet.com/cmmc-2-small-contractors",
+    "mainEntityOfPage": "https://net.buteranet.com/field-notes/cmmc-2-small-contractors/",
     "keywords": ["CMMC", "CMMC 2.0", "defense contractors", "DoD cybersecurity", "NIST 800-171", "small business compliance"]
   }
   </script>
@@ -345,6 +345,10 @@
 
 <article class="article-container">
 
+  <div class="callout">
+    <p>Written in May 2026, facts corrected December 31, 2026. On July 13, 2026 the Department of War <a href="https://www.bdo.com/insights/industry-specialty-consulting/cmmc-phase-2-rollout-suspension-what-defense-contractors-need-to-know">suspended CMMC Phase 2</a>, the step that would have put third-party certification into new solicitations from November 10. Self-assessments, SPRS scores and DFARS 252.204-7012 still apply. This can change again, so confirm the level and assessment type your contract names before acting on any part of this.</p>
+  </div>
+
   <p>
     The Cybersecurity Maturity Model Certification (CMMC) 2.0 compliance industry has created a market for fear. Small defense contractors are being sold six-figure compliance engagements for requirements that, in many cases, a disciplined three-person internal effort could address in 90 days. I am not saying CMMC 2.0 is simple. I am saying the complexity is consistently misrepresented in ways that benefit consultants more than contractors.
   </p>
@@ -392,7 +396,7 @@
   </table></div>
 
   <p>
-    If you are a small defense contractor, a law firm handling government contracts, an engineering firm with Defense Federal Acquisition Regulation Supplement (DFARS) clauses in your contracts, a technology company supporting a prime contractor, you almost certainly fall under Level 2. You are probably not Level 3 unless your Contracting Officer has specifically identified you as supporting a critical national security program.
+    What decides the level is the information, not the size or type of firm. If your contracts involve only FCI, you are at Level 1. If you receive or create CUI, whether as a small manufacturer, a law firm, an engineering firm or a technology company supporting a prime contractor, plan for Level 2. You are probably not Level 3 unless your Contracting Officer has specifically identified you as supporting a critical national security program.
   </p>
   <p>
     Level 2 is where 90 percent of the compliance industry operates and where 90 percent of the fear-selling happens. So Level 2 is where this post focuses.
@@ -400,7 +404,7 @@
 
   <h2>What Level 2 Is Actually Asking For</h2>
   <p>
-    CMMC Level 2 maps directly to NIST SP 800-171 Revision 2. That standard has 110 security requirements organized across 14 control families. If you have handled any federal contractor work in the last decade, you have already been contractually required to implement these controls under DFARS clause 252.204-7012. CMMC 2.0 Level 2 does not add new technical requirements, it adds verified compliance requirements.
+    CMMC Level 2 maps directly to NIST SP 800-171 Revision 2. That standard has 110 security requirements organized across 14 control families. If your defense contracts involve CUI and carry clause 252.204-7012 of the Defense Federal Acquisition Regulation Supplement (DFARS), you have been required to implement these controls since the end of 2017. CMMC 2.0 Level 2 does not add new technical requirements, it adds verified compliance requirements.
   </p>
   <p>
     The 14 families are: Access Control, Awareness and Training, Audit and Accountability, Configuration Management, Identification and Authentication, Incident Response, Maintenance, Media Protection, Personnel Security, Physical Protection, Risk Assessment, Security Assessment, System and Communications Protection, and System and Information Integrity.
@@ -431,6 +435,9 @@
     No organization achieves 110 out of 110 controls on day one. The POA&amp;M is the document that formally acknowledges which requirements are not yet met, what the remediation plan is, and what the completion timeline looks like. In DoD RMF practice, a well-structured POA&amp;M is not a liability, it is evidence of disciplined risk management. An assessor who sees a clean POA&amp;M with specific timelines and ownership trusts your program more than an organization that claims full compliance with no documented gaps.
   </p>
   <p>
+    CMMC does limit what a POA&amp;M can carry. Level 1 allows none. At Level 2 you need at least 80 percent of the total score, most requirements worth more than one point cannot be left open, neither can the SSP itself, and everything on the list has to be closed within 180 days (<a href="https://www.law.cornell.edu/cfr/text/32/170.21">32 CFR 170.21</a>).
+  </p>
+  <p>
     I have spent 18 years writing and reviewing POA&amp;Ms. The most common failure is treating them as a compliance artifact rather than a management tool. A POA&amp;M that nobody owns, with completion dates that have passed two quarters in a row, is worse than no POA&amp;M at all, it tells an assessor that your organization does not take its own commitments seriously.
   </p>
 
@@ -459,10 +466,10 @@
     <h3>Days 31&ndash;60: Build the Foundation Documents</h3>
     <ul>
       <li>Draft your System Security Plan using NIST&#39;s free CUI SSP template, then check each requirement against the SP 800-171A assessment procedures</li>
-      <li>Score each of the 110 requirements: Implemented, Partially Implemented, Not Implemented, or Not Applicable</li>
-      <li>Begin your POA&amp;M for every requirement not marked Implemented, assign ownership and realistic completion dates</li>
+      <li>Score each of the 110 requirements as Met, Not Met or Not Applicable. A partly finished requirement counts as Not Met, with partial credit only in narrow cases such as multi-factor authentication and encryption (<a href="https://www.law.cornell.edu/cfr/text/32/170.24">32 CFR 170.24</a>)</li>
+      <li>Begin your POA&amp;M for every requirement marked Not Met, assign ownership and realistic completion dates</li>
       <li>Document your network diagram and data flow within the CUI boundary</li>
-      <li>Calculate your SPRS (Supplier Performance Risk System) score using the DoD scoring methodology and submit it, this is already required under DFARS 252.204-7019</li>
+      <li>Calculate your SPRS (Supplier Performance Risk System) score using the DoD scoring methodology, and post it where your contract&#39;s CMMC or DFARS clauses require it. Contracts from before February 2026 may still cite DFARS 252.204-7019, which newer ones have dropped</li>
     </ul>
   </div>
 
@@ -488,17 +495,23 @@
 
   <h3>Myth 1: You Need a New SIEM Right Now</h3>
   <p>
-    A Security Information and Event Management (SIEM) platform is a powerful tool for large organizations with dedicated security operations staff. For a 20-person defense contractor, deploying a SIEM before you have completed your SSP or your CUI inventory is backwards. The requirement is to have audit logs and to review them, not to have a six-figure platform that no one monitors. Microsoft 365 native audit logging, properly configured and reviewed, satisfies the audit requirement for most small organizations.
+    A Security Information and Event Management (SIEM) platform is a powerful tool for large organizations with dedicated security operations staff. For a 20-person defense contractor, deploying a SIEM before you have completed your SSP or your CUI inventory is backwards. The requirement is to have audit logs and to review them, not to have a six-figure platform that no one monitors. Microsoft 365 native audit logging, properly configured and reviewed, covers much of the audit requirement for a small organization. Workstations and network equipment still need logs of their own.
   </p>
 
   <h3>Myth 2: CMMC Requires Classified-Level Security</h3>
   <p>
-    CMMC Level 2 does not require air-gapped systems, classified processing, or government-furnished equipment. It requires protecting CUI, which is sensitive but not classified. The controls map to enterprise commercial best practices: access control, encryption in transit and at rest, patching, logging, and physical protection of workstations. A well-managed Microsoft 365 Business Premium deployment addresses the majority of Level 2 requirements in a small organization.
+    CMMC Level 2 does not require air-gapped systems, classified processing, or government-furnished equipment. It requires protecting CUI, which is sensitive but not classified. The controls map to enterprise commercial best practices: access control, encryption in transit and at rest, patching, logging, and physical protection of workstations. Business-grade tools you may already own cover many of the technical controls.
+  </p>
+  <p>
+    Where the CUI sits still matters. DFARS 252.204-7012 requires any cloud service that holds it to meet security equivalent to the FedRAMP Moderate baseline, and Microsoft <a href="https://learn.microsoft.com/en-us/compliance/us-government/gov-cmmc">names its GCC High environment</a>, not the ordinary commercial one, for Level 2. Settle that before moving CUI into any Microsoft 365 tenant.
   </p>
 
   <h3>Myth 3: Third-Party Assessment Is Always Required for Level 2</h3>
   <p>
-    The CMMC 2.0 rule allows many Level 2 contractors to self-assess rather than go through a C3PAO. Third-party assessment at Level 2 is required only for contractors on programs specifically identified by the DoD as requiring it, and that designation must appear in your solicitation or contract. If your contract does not specify a C3PAO assessment requirement, self-assessment with SPRS score submission is the baseline obligation.
+    The CMMC 2.0 rule allows some Level 2 contractors to self-assess rather than go through a C3PAO, and while Phase 2 is suspended new solicitations ask for self-assessment. Third-party assessment at Level 2 is required only for contractors on programs specifically identified by the DoD as requiring it, and that designation must appear in your solicitation or contract. If your contract does not specify a C3PAO assessment requirement, self-assessment with SPRS score submission is the baseline obligation. A signed contract that already requires a C3PAO keeps that requirement until the contracting officer modifies it.
+  </p>
+  <p>
+    Self-assessment is not the light option. At Level 2 it is repeated every three years, and at every level a senior official has to affirm compliance in SPRS each year (<a href="https://www.law.cornell.edu/cfr/text/32/170.22">32 CFR 170.22</a>).
   </p>
 
   <div class="callout">
